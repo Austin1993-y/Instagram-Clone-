@@ -1,0 +1,276 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.instagram{
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+.menu{
+  width: 20%;
+}
+
+.feed{
+  width: 50%;
+}
+
+.suggestion{
+  width: 30%;
+}
+
+.menu-comp{
+  padding: 10px;
+  position: fixed;
+}
+
+.menu-comp .insta-image{
+  margin-top: 20px;
+  width: 100px;
+}
+
+.menu-comp .unorder-list li img{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.menu-comp .unorder-list li {
+  margin-top: 20px;
+}
+
+.menu-comp .unorder-menu li img{
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+
+.menu-comp .unorder-menu li {
+  margin-top: 20px;
+}
+
+.menu-comp .unorder-menu{
+  margin-top: 200px;
+}
+
+.feeds{
+  background-color:rgb(248, 249, 250);
+  position: relative;
+  width: 100%;
+  height:100vmax;
+}
+
+.feeds .stories{
+  width: 100%;
+  height: 80px;
+}
+
+.Container{
+  margin-top: 10px;
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  padding-left: 10px;
+}
+
+.Container .user-profile{
+ display: flex;
+ margin-top: 30px;
+}
+
+.Container .user-image{
+ width: 30px;
+ height: 30px;
+ border-radius: 50%;
+ margin-right: 10px;
+}
+
+.post-content .post-image{
+  width: 400px;
+  height: 300px;
+  margin-top: 10px;
+  padding-left: 50px;
+  position: relative;
+}
+
+.post-content .post-operation{
+  display: flex;
+  width: 25px;
+  height: 25px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.post-content .post-operation img{
+  margin-left: 10px;
+}
+
+.suggestion{
+    margin-top: 20px;
+}
+
+.suggestion .sug-myaccount{
+  display: flex;
+}
+
+.suggestion .sug-myaccount img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 5Px;
+    margin-bottom: 10px;
+}
+
+.suggestion .sug-myaccount h5{
+   margin-right: 40px;
+   padding-top: 10px;
+}
+
+.suggestion .sug-myaccount h4{
+    color: rgb(107, 153, 190);
+    padding-top: 10px;
+}
+
+.suggestion .sug-see{
+  display: flex;
+  width: 300px;
+  padding-top: 20px;
+  padding-left: 10px;
+}
+
+.suggestion .sug-see h4{
+  margin-left: 100px;
+}
+
+.suggestion .sug-profile{
+  display: flex;
+  margin-top: 10px;
+  width: 300px;
+  padding-left: 10px;
+}
+.suggestion .sug-profile img{
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  margin-right: 5Px;
+  margin-bottom: 10px;
+}
+.suggestion .sug-profile .name-follow{
+  display: flex;
+}
+.suggestion .sug-profile h5{
+ width: 200px;
+}
+
+.suggestion .sug-profile h4{
+
+  color: rgb(107, 153, 190);
+}
+
+.story-container{
+   display: flex;
+   width: 100%;
+   height: inherit;
+}
+
+.story-container .story-content{
+  padding-left: 10px;
+}
+.story-container .story-content img{
+   width: 60px;
+   height: 60px;
+   border-radius: 50%;
+   border: 2px solid;
+   border-color: red green yellow blue;
+}
+
+.view-contaier{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+}
+
+.view-contaier .view-content{
+  display: flex;
+  align-items: center;
+  width: 50%;
+  height: 100vh;
+}
+
+.view-contaier .view-content img{
+  width: 100%;
+  height: 100vh;
+}
+
+.view-contaier .view-content .Arrow{
+  width: 20px;
+  height: 30px;
+  margin: 30px;
+}
+
+.profile-main{
+  width: 100%;
+  height: 100vh;
+}
+
+.profile-contailer{
+  width: 100%;
+  height: 100vh;
+  width: 100%;
+  height: 100px;
+}
+.profile-content{
+  margin: 20px;
+  display: flex;
+}
+.profile-content img{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.profile-content .profile-options{
+  display: flex;
+  justify-content: space-around;
+  height: 100px;
+  width: 100%;
+  padding-top: 50px;
+}
+
+.profile-content .profile-update input{
+  margin-top: 10px;
+}
+
+.profile-content .profile-update button{
+  margin-top: 10px;
+}
+
+.profile-followers img{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.profile-followers .follower{
+  display: flex;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.profile-followers .follower h5{
+  padding-top: 8px;
+  margin-left: 10px;
+}
+
+.follower .followers-profile{
+  width: 20%;
+  display: flex;
+}
+
+
+
